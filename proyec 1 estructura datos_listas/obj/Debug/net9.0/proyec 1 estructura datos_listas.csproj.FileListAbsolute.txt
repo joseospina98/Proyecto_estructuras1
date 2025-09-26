@@ -1,0 +1,14 @@
+C:\Users\ACER\Desktop\proyec 1 estructura datos_listas\bin\Debug\net9.0\proyec 1 estructura datos_listas.exe
+C:\Users\ACER\Desktop\proyec 1 estructura datos_listas\bin\Debug\net9.0\proyec 1 estructura datos_listas.deps.json
+C:\Users\ACER\Desktop\proyec 1 estructura datos_listas\bin\Debug\net9.0\proyec 1 estructura datos_listas.runtimeconfig.json
+C:\Users\ACER\Desktop\proyec 1 estructura datos_listas\bin\Debug\net9.0\proyec 1 estructura datos_listas.dll
+C:\Users\ACER\Desktop\proyec 1 estructura datos_listas\bin\Debug\net9.0\proyec 1 estructura datos_listas.pdb
+C:\Users\ACER\Desktop\proyec 1 estructura datos_listas\obj\Debug\net9.0\proyec 1 estructura datos_listas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ACER\Desktop\proyec 1 estructura datos_listas\obj\Debug\net9.0\proyec 1 estructura datos_listas.AssemblyInfoInputs.cache
+C:\Users\ACER\Desktop\proyec 1 estructura datos_listas\obj\Debug\net9.0\proyec 1 estructura datos_listas.AssemblyInfo.cs
+C:\Users\ACER\Desktop\proyec 1 estructura datos_listas\obj\Debug\net9.0\proyec 1 estructura datos_listas.csproj.CoreCompileInputs.cache
+C:\Users\ACER\Desktop\proyec 1 estructura datos_listas\obj\Debug\net9.0\proyec 1 estructura datos_listas.dll
+C:\Users\ACER\Desktop\proyec 1 estructura datos_listas\obj\Debug\net9.0\refint\proyec 1 estructura datos_listas.dll
+C:\Users\ACER\Desktop\proyec 1 estructura datos_listas\obj\Debug\net9.0\proyec 1 estructura datos_listas.pdb
+C:\Users\ACER\Desktop\proyec 1 estructura datos_listas\obj\Debug\net9.0\proyec 1 estructura datos_listas.genruntimeconfig.cache
+C:\Users\ACER\Desktop\proyec 1 estructura datos_listas\obj\Debug\net9.0\ref\proyec 1 estructura datos_listas.dll
